@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fur-fect HQ</title>
+
+    <!-- Google Fonts: an elegant heading font and a clean body font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header: logo on the left and navigation on the right -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="The Fur-fect HQ home">
+                <img src="images/logo.png" alt="The Fur-fect HQ logo featuring a cat and dog">
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#shop">Shop</a>
+                <a href="#booking">Book a Visit</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: the main welcome message and page actions -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A little place for a whole lot of love</p>
+                <h1>Where every pet feels <span>at home.</span></h1>
+                <p class="hero-text">
+                    Shop everyday pet essentials, plan a peaceful visit, and make
+                    more meaningful memories with your favorite companions.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#shop">Explore the Shop</a>
+                    <a class="button button-secondary" href="#booking">Plan a Visit</a>
+                </div>
+                <p class="hero-note">A thoughtful space for every fur family.</p>
+            </div>
+
+            <!-- Decorative welcome card made with simple CSS shapes -->
+            <div class="hero-art" aria-label="A welcoming message for pets and their families">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="welcome-card">
+                    <p class="card-small">THE FUR-FECT HQ</p>
+                    <p class="card-title">Happy paws.<br>Happy hearts.</p>
+                    <span class="card-line"></span>
+                    <p class="card-note">Shop, stay, and spend time together.</p>
+                </div>
+                <span class="decor-dot dot-one"></span>
+                <span class="decor-dot dot-two"></span>
+            </div>
+        </section>
+
+        <!-- About Section: business background and purpose from the proposal -->
+        <section class="about section-wrap" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">A home for every kind of love</p>
+                <h2>Welcome to The Fur-fect HQ</h2>
+                <p class="section-intro">
+                    More than a pet shop, it is a place for fur parents and their
+                    companions to shop, relax, and enjoy time together.
+                </p>
+            </div>
+
+            <div class="about-content">
+                <article class="about-card">
+                    <span class="small-label">OUR STORY</span>
+                    <h3>Made for fur families</h3>
+                    <p>
+                        The Fur-fect HQ is an all-in-one pet mall created to bring
+                        household pet essentials and peaceful bonding spaces
+                        together in one welcoming place.
+                    </p>
+                </article>
+                <article class="about-card about-card-light">
+                    <span class="small-label">OUR PURPOSE</span>
+                    <h3>Care made convenient</h3>
+                    <p>
+                        Our goal is to make pet care easier through online shopping
+                        and organized activity reservations, while celebrating the
+                        special bond between people and their pets.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Highlights Section: previews the five key features in the proposal -->
+        <section class="features section-wrap" id="features">
+            <div class="section-heading">
+                <p class="eyebrow">Little things that make a big difference</p>
+                <h2>Thoughtful features for your fur family</h2>
+                <p class="section-intro">
+                    A simple online space designed to make shopping and planning
+                    your next visit feel easy.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card" id="shop">
+                    <span class="feature-number">01</span>
+                    <h3>Online Product Store</h3>
+                    <p>Browse pet food, toys, comfort items, and everyday essentials for home delivery.</p>
+                    <a href="#contact" class="text-link">Ask about the shop</a>
+                </article>
+
+                <article class="feature-card" id="booking">
+                    <span class="feature-number">02</span>
+                    <h3>Activity Booking</h3>
+                    <p>Plan ahead and reserve a date and time for mall attractions and bonding spaces.</p>
+                    <a href="#contact" class="text-link">Plan a visit</a>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-number">03</span>
+                    <h3>Pet Profile Creator</h3>
+                    <p>Keep your pet's name, breed, and size together for a more personal experience.</p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-number">04</span>
+                    <h3>Peaceful Contact Form</h3>
+                    <p>Send questions or share feedback through a simple and welcoming contact space.</p>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-number">05</span>
+                    <h3>Interactive Mall Gallery</h3>
+                    <p>Explore welcoming pet-friendly spaces made for owners and their companions.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Call to Action Section: encourages visitors to get in touch -->
+        <section class="visit-banner">
+            <div>
+                <p class="eyebrow">Your next happy memory starts here</p>
+                <h2>Make room for more quality time.</h2>
+                <p>Discover a place where shopping and bonding come together.</p>
+            </div>
+            <a class="button button-light" href="#contact">Get in Touch</a>
+        </section>
+    </main>
+
+    <!-- Footer: contact details and developer information from the proposal -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="The Fur-fect HQ logo">
+                <p>A happy place for fur parents and their pets.</p>
+            </div>
+            <div class="footer-contact">
+                <p class="eyebrow">LET'S KEEP IN TOUCH</p>
+                <h2>We would love to hear from you.</h2>
+                <p>Email: <a href="mailto:nambatacshaina.cmu@gmail.com">nambatacshaina.cmu@gmail.com</a></p>
+                <p>Facebook: Shaina Montecillo Nambatac</p>
+                <p>Phone: <a href="tel:+639678136793">+63 967 813 6793</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Fur-fect HQ. All rights reserved.</p>
+            <p>Website developed by Shaina Montecillo Nambatac.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
